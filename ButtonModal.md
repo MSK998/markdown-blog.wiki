@@ -1,6 +1,6 @@
 # ButtonModal Component
 
-The button modal component is a component to generate the a modal with a confirmation window, many areas of the modal can be changed. This component is really useful to warn the user of an action that has important consequences. 
+A component to generate the a modal with a confirmation window, many areas of the modal can be changed. This is really useful to warn the user of an action that has important consequences. 
 
 ## Props
 
