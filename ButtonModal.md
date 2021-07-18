@@ -72,4 +72,6 @@ methods: {
 
 The outcome being: 
 
+![](https://github.com/MSK998/markdown-blog/blob/master/wiki/images/ModalButton_Example.png)
 
+![](https://github.com/MSK998/markdown-blog/blob/master/wiki/images/ModalButton_ModalExample.png)
