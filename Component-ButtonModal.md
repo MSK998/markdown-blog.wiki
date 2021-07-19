@@ -1,4 +1,4 @@
-# ButtonModal Component
+# ButtonModal
 
 A component to generate the a modal with a confirmation window, many areas of the modal can be changed. This is really useful to warn the user of an action that has important consequences. 
 
